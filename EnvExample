@@ -1,0 +1,26 @@
+# Токен сообщества ВКонтакте (Управление → Работа с API)
+VK_TOKEN=
+
+# Ключ ProxyAPI.ru
+PROXY_API_KEY=
+
+# Модель Gemini. В формате Google имя короткое, без префикса google/
+GEMINI_MODEL=gemini-3.8-flash
+
+# Адрес ProxyAPI и версия API. Для Google GenAI SDK нужна именно v1beta
+PROXYAPI_BASE_URL=https://api.proxyapi.ru
+PROXYAPI_API_VERSION=v1beta
+
+# Память и ограничения
+MAX_HISTORY_MESSAGES=100
+MAX_USER_MESSAGE_LENGTH=3500
+VK_MESSAGE_LIMIT=4096
+MAX_DIALOGS=10
+
+# Генерация ответа
+GEMINI_TEMPERATURE=0.7
+GEMINI_MAX_OUTPUT_TOKENS=2048
+GEMINI_TIMEOUT_SECONDS=60
+GEMINI_RETRY_COUNT=2
+
+LOG_LEVEL=INFO
